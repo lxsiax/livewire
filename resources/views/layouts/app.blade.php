@@ -40,7 +40,9 @@
             </div>
         </div>
     </div>
-    {{ $slot }}
+    <div class="container mt-10 mx-10">
+        {{$slot}}
+    </div>
 
     @livewireScripts
 </body>
